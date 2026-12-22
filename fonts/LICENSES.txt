@@ -1,0 +1,2 @@
+Figtree: SIL Open Font License 1.1, https://github.com/erikdkennedy/figtree
+Syncopate: Apache License 2.0, https://fonts.google.com/specimen/Syncopate
