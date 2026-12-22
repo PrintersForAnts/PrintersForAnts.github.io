@@ -1,0 +1,378 @@
+{
+  "_help": "Optional extras for the mods page. Keys are folders inside Mods/. A new mod works without an entry here: its title and description come from the table in Mods/README.md, or else from its own readme.",
+  "hide": [
+    "hartk1213/Backers(OLD)"
+  ],
+  "split": [
+    "hartk1213/180"
+  ],
+  "names": {
+    "hartk1213": "HartK"
+  },
+  "mods": {
+    "Asica10/Crazy_Ivan_double_shear": {
+      "title": "Crazy Ivan, double shear",
+      "category": "Motion"
+    },
+    "Asica10/Z_idler": {
+      "title": "Z idler for 15 mm toothed idlers",
+      "description": "Z idler carriage for a 15 mm toothed idler, and a Z idler body with a cutout for wires.",
+      "category": "Motion"
+    },
+    "BlueSandBox/Nema_17_Z_Motor_Mount": {
+      "title": "NEMA 17 Z motor mount",
+      "description": "Replaces the NEMA 14 Z motors with NEMA 17s.",
+      "category": "Motion"
+    },
+    "BnE/Nozzle_Brush": {
+      "title": "Nozzle brush",
+      "description": "Mounts a brush by the bed for cleaning the nozzle.",
+      "category": "Extras"
+    },
+    "CoookieTM/EZ motor cover": {
+      "title": "EZ motor cover",
+      "category": "Motion",
+      "description": "A motor cover that's easier to print, with or without support."
+    },
+    "CoookieTM/OwO chef bolt": {
+      "title": "OwO chef bolt",
+      "description": "A Z endstop housing that's easier to print.",
+      "category": "Probes and endstops"
+    },
+    "CoookieTM/PIP inner access z chain": {
+      "title": "Print-in-place Z chain",
+      "description": "A Z cable chain that prints in place and opens from the inside.",
+      "category": "Cables and chains"
+    },
+    "CoookieTM/aesthetic panel clips": {
+      "title": "Aesthetic no-panel clips",
+      "description": "Purely for looks. They won't work with panels or an enclosure.",
+      "category": "Panels and skirts"
+    },
+    "CoookieTM/b motor tail mount": {
+      "title": "B motor zip tie mount",
+      "description": "Adds a zip tie point behind the B motor.",
+      "category": "Cables and chains"
+    },
+    "CoookieTM/beefy handle": {
+      "title": "Beefed up side handle",
+      "description": "A side handle. It isn't compatible with panels.",
+      "category": "Frame"
+    },
+    "CoookieTM/fixed spinner": {
+      "title": "Z motor spinner flags",
+      "category": "Extras",
+      "description": "Spinner flags for the Z drives. Needs 8x3 mm magnets."
+    },
+    "CoookieTM/larger z belt covers": {
+      "title": "Larger Z belt covers",
+      "description": "Covers the 2 mm gap in the deck panel.",
+      "category": "Panels and skirts"
+    },
+    "CoookieTM/rolling spool mount": {
+      "title": "Spool mount with rollers",
+      "description": "Reduces friction on the spool. Single and dual versions.",
+      "category": "Filament"
+    },
+    "Finn2708/AB_Motor_Microfit_Connector": {
+      "title": "A/B motor Micro-Fit connector",
+      "description": "Holds a Molex Micro-Fit plug so the A/B motors can be unplugged.",
+      "category": "Cables and chains"
+    },
+    "Finn2708/Dual_MGN7_Toolhead_Carriage": {
+      "title": "Dual MGN7 toolhead carriage",
+      "description": "Uses two MGN7H rails in place of one MGN9C. Its author marks it as untested.",
+      "category": "Toolheads"
+    },
+    "Finn2708/Zerofilter_mounting_bracket": {
+      "title": "Zerofilter mounting bracket",
+      "category": "Fans and filters",
+      "description": "A bracket for mounting the Zerofilter."
+    },
+    "G/1515 BTT SFS Mount": {
+      "title": "BTT smart filament sensor mount",
+      "description": "Mounts the BTT smart filament sensor in place of the bowden tube holder.",
+      "category": "Filament"
+    },
+    "G/1515 Bed Angle Bracket Notched": {
+      "title": "Notched bed angle bracket",
+      "description": "Lets the R1 filter fit with the original, shorter bed extrusions.",
+      "category": "Frame"
+    },
+    "G/1515 Daygreen 5VDC Regulator Mount": {
+      "title": "Daygreen 5 V regulator mount",
+      "category": "Electronics",
+      "description": "A low profile mount for a Daygreen 5 V regulator in the electronics bay."
+    },
+    "G/Bowden Tube Holder Extended": {
+      "title": "Extended bowden tube holder",
+      "description": "Fits the R1 top panel with 3 mm foam.",
+      "category": "Filament"
+    },
+    "G/More WAGO Mounts": {
+      "title": "More WAGO mounts",
+      "description": "Mounts for two five-port or two three-port WAGOs.",
+      "category": "Electronics"
+    },
+    "G/Zip Tie and PCB DIN Clip": {
+      "title": "Zip tie and PCB DIN clip",
+      "description": "The PCB DIN clip with added slots for zip ties.",
+      "category": "Electronics"
+    },
+    "Kayos Maker/Flat Z Belt Covers": {
+      "title": "Flat Z belt covers",
+      "category": "Panels and skirts",
+      "description": "Flat covers for the Z belts."
+    },
+    "L.e.o.p.a.r.d/Clips": {
+      "title": "Extrusion clips",
+      "description": "Clips for mounting things on 1515 and 2020 extrusion.",
+      "category": "Panels and skirts"
+    },
+    "L.e.o.p.a.r.d/EasierZDrives": {
+      "title": "Easier Z drives",
+      "description": "Two alternate Z drives that are easier to service.",
+      "category": "Motion"
+    },
+    "L.e.o.p.a.r.d/Firmware": {
+      "title": "Leopard's config and wiring photos",
+      "description": "Labeled wiring photos and a Klipper config with auto Z calibration and sensorless X/Y. Change it for your own printer before using it.",
+      "category": "Electronics"
+    },
+    "L.e.o.p.a.r.d/FrenzyCarriage": {
+      "title": "Frenzy carriage",
+      "description": "An alternate carriage for Micron and other 1515 printers with MGN9C rails.",
+      "category": "Toolheads"
+    },
+    "L.e.o.p.a.r.d/HeatsetZTensioner": {
+      "title": "Heatset Z tensioner",
+      "description": "An alternate Z idler that can take a heatset insert.",
+      "category": "Motion"
+    },
+    "L.e.o.p.a.r.d/KeyedSkirts": {
+      "title": "Keyed skirts",
+      "category": "Panels and skirts",
+      "description": "Skirts that key together."
+    },
+    "L.e.o.p.a.r.d/KineKlicky": {
+      "title": "KineKlicky",
+      "description": "A Klicky probe on a kinematic mount, for when your Klicky slides around.",
+      "category": "Probes and endstops"
+    },
+    "L.e.o.p.a.r.d/M3MicronFeetAdapter": {
+      "title": "M3 feet adapter",
+      "description": "Lets the stock Z drive baseplate take anything with an M3 screw, such as V0 feet.",
+      "category": "Frame"
+    },
+    "L.e.o.p.a.r.d/PiCameraMountFor1515": {
+      "title": "Pi camera mount for 1515",
+      "description": "An adjustable mount for a standard Pi camera.",
+      "category": "Electronics"
+    },
+    "L.e.o.p.a.r.d/RibbitToolhead": {
+      "title": "Ribbit toolhead",
+      "description": "Puts the part cooling fans on external legs, for more direct cooling.",
+      "category": "Toolheads"
+    },
+    "L.e.o.p.a.r.d/TwoPartKlickyProbeMount": {
+      "title": "Two-part Klicky probe mount",
+      "description": "The stock Klicky shape, printed in two pieces so the magnets are easier to set flat.",
+      "category": "Probes and endstops"
+    },
+    "LordKillZone/Side_3010_bedfans": {
+      "title": "3010 side bed fans",
+      "description": "Mounts a 3010 blower at the side, under the bed.",
+      "category": "Fans and filters"
+    },
+    "Maker Technologies/RRF Firmware": {
+      "title": "RepRapFirmware config",
+      "description": "A RepRapFirmware config for use with Duet Web Control.",
+      "category": "Electronics"
+    },
+    "ReillyBex": {
+      "title": "Klicky PCB dock and double no-drop nut",
+      "description": "An R1 Klicky PCB dock for the ArchetypeBB toolhead, and a double no-drop nut with 12 mm spacing.",
+      "category": "Probes and endstops"
+    },
+    "Reiten966/Foldable_Spool_Holder": {
+      "title": "Foldable spool holder",
+      "description": "A spool holder that folds up to save space.",
+      "category": "Filament"
+    },
+    "Reiten966/Micron_Aluminum_X Carriages": {
+      "title": "Aluminum X carriages",
+      "description": "CNC carriages for the Mini Afterburner, with and without the LGX Lite.",
+      "category": "Toolheads"
+    },
+    "Reiten966/Micron_Case_Light": {
+      "title": "Case light",
+      "category": "Lighting",
+      "description": "A case light body and cover for 1515 extrusion."
+    },
+    "Reiten966/Micron_Handles": {
+      "title": "Micron handles",
+      "description": "A handle for 1515 printers with 3 mm panels.",
+      "category": "Frame"
+    },
+    "Shix/MicronPlus mini12864 front skirt mount": {
+      "title": "mini12864 front skirt mount",
+      "description": "Ways to mount a mini12864 display in the Micron+ front skirt.",
+      "category": "Panels and skirts"
+    },
+    "TheWarolf/AntiRotationCorners": {
+      "title": "Anti-rotation corners",
+      "description": "Modified corner pieces for the bed support extrusions.",
+      "category": "Frame"
+    },
+    "TheWarolf/UglyNeopixelMount": {
+      "title": "Neopixel mount",
+      "description": "A simple Neopixel strip mount for 1515 extrusion.",
+      "category": "Lighting"
+    },
+    "gfunnymoney/MicronPlusDinRailMount": {
+      "title": "Micron+ DIN rail mount",
+      "category": "Electronics",
+      "description": "Mounts DIN rail in a Micron+."
+    },
+    "gfunnymoney/MicronSideSkirtKeystonePort": {
+      "title": "Keystone side skirt",
+      "description": "A side skirt with a keystone port, for the 120 mm Micron.",
+      "category": "Panels and skirts"
+    },
+    "hartk1213/180/MellowTFTDisplayFrontSkirt": {
+      "title": "Mellow TFT front skirt",
+      "description": "A front skirt for the Mellow TFT display, for the 180 mm build.",
+      "category": "Panels and skirts"
+    },
+    "hartk1213/180/SlottedSkirts": {
+      "title": "Slotted skirts",
+      "description": "Slotted skirts for the 180 mm build, with parts for a Waveshare 4.3 display.",
+      "category": "Panels and skirts"
+    },
+    "hartk1213/180/Waveshare4.3": {
+      "title": "Waveshare 4.3 front skirt",
+      "description": "A front skirt and mount for the Waveshare 4.3 display, for the 180 mm build.",
+      "category": "Panels and skirts"
+    },
+    "hartk1213/Dummy13_Parts": {
+      "title": "Dummy 13 Micron parts",
+      "description": "Micron-themed parts for the Dummy 13 figure.",
+      "category": "Extras"
+    },
+    "hartk1213/LRS-150-Stacked": {
+      "title": "Stacked LRS-150 electronics",
+      "description": "Stacked mounts for an LRS-150 power supply and an Octopus board.",
+      "category": "Electronics"
+    },
+    "hartk1213/LiveIdler_XY_Joints_LeafCutter": {
+      "title": "Live idler XY joint for LeafCutter",
+      "description": "The upper left live idler XY joint, changed to work with the LeafCutter.",
+      "category": "Motion"
+    },
+    "hartk1213/MicroDOOM": {
+      "title": "MicroDOOM",
+      "description": "CAD files only.",
+      "category": "Extras"
+    },
+    "hartk1213/Panel_Clip_Plate_Holder": {
+      "title": "Plate holder panel clips",
+      "description": "Panel clips that also hold your spare build plates.",
+      "category": "Panels and skirts"
+    },
+    "hartk1213/Pin_Mod": {
+      "title": "Pin mod",
+      "description": "Uses pins in the A/B drives, XY joints and idlers.",
+      "category": "Motion"
+    },
+    "hartk1213/Printed64T_With_20T": {
+      "title": "Printed 64T and 20T pulley",
+      "category": "Motion",
+      "description": "A printed 64T pulley combined with a 20T."
+    },
+    "hartk1213/Rear_Panel_Umbilical": {
+      "title": "Rear panel umbilical",
+      "description": "A cable duct for a rear panel umbilical, with a new bowden tube entry.",
+      "category": "Cables and chains"
+    },
+    "hartk1213/Spinner": {
+      "title": "A/B drive spinner",
+      "description": "A spinner for the A/B drives.",
+      "category": "Extras"
+    },
+    "hartk1213/Z_Umbilical": {
+      "title": "Z umbilical",
+      "description": "CAD file only.",
+      "category": "Cables and chains"
+    },
+    "hartk1213/bed_wagos": {
+      "title": "Bed WAGOs",
+      "description": "WAGO mounts for the bed wiring.",
+      "category": "Electronics"
+    },
+    "hartk1213/belt_chain": {
+      "title": "Belt chain",
+      "description": "A printed Z chain with a length of GT2 belt down the middle.",
+      "category": "Cables and chains"
+    },
+    "pnewb/Skirt_LED_PCB": {
+      "title": "Skirt LED board",
+      "description": "A custom LED board for the skirts, with KiCad files.",
+      "category": "Lighting"
+    },
+    "risqy/Micron-Plus-Bed-Fans": {
+      "title": "Micron+ 4010 bed fans",
+      "description": "Mounts two 4010 blowers under the bed of a Micron+.",
+      "category": "Fans and filters"
+    },
+    "sebbe/ledbars": {
+      "title": "LED bars",
+      "description": "LED bars for the top extrusions.",
+      "category": "Lighting"
+    },
+    "sebbe/lgx-to-pancake-board": {
+      "title": "LGX Lite to pancake board adapter",
+      "category": "Toolheads",
+      "description": "Mounts a pancake board on the LGX Lite."
+    },
+    "sebbe/panelspacers": {
+      "title": "Panel spacers",
+      "description": "Spacers that stop the belts and rail carriages rubbing on the panels.",
+      "category": "Panels and skirts"
+    },
+    "sebbe/powge60t-zdrives": {
+      "title": "Z drives for Powge 60T pulleys",
+      "description": "Z drives changed to fit all-metal 60T pulleys from Powge.",
+      "category": "Motion"
+    },
+    "sphyx42/Mini Stealthburner Micron Hex": {
+      "title": "Mini Stealthburner Micron hex",
+      "description": "A one-layer Micron logo hex for the Mini Stealthburner.",
+      "category": "Extras"
+    },
+    "xbst_/2_Piece_Skirt_Display_Mount": {
+      "title": "2-piece skirt display mount",
+      "description": "An insert for the middle hex of the front skirts that takes the stock display mount.",
+      "category": "Panels and skirts"
+    },
+    "xbst_/Dragchain_Thermistor": {
+      "title": "Drag chain chamber thermistor",
+      "description": "Holds a chamber thermistor on the drag chain guide.",
+      "category": "Electronics"
+    },
+    "xbst_/LED_Mount": {
+      "title": "Top LED mount",
+      "description": "A top mount for LED strips with M3 holes.",
+      "category": "Lighting"
+    },
+    "xbst_/Simpler_Electronics": {
+      "title": "Simpler electronics",
+      "description": "Electronics mounts with no hinge, for a UHP power supply, a BTT Octopus and a Pi.",
+      "category": "Electronics"
+    },
+    "xbst_/Vertical_Pi": {
+      "title": "Vertical Pi",
+      "description": "Moves the Pi so its pins can't short on the bottom panel and are easier to reach.",
+      "category": "Electronics"
+    }
+  }
+}
