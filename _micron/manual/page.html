@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="https://printersforants.com{{URL}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:image" content="https://printersforants.com/img/og.jpg">
+{{ICON}}
+<link rel="stylesheet" href="/Micron/manual/manual.css">
+<script defer src="/Micron/manual/manual.js"></script>
+</head>
+<body class="{{CLS}}">
+<a class="skip" href="#main">Skip to the manual</a>
+<header><nav class="site" aria-label="Printers for Ants">
+<a class="home" href="/">{{ANT}}Printers for Ants</a>
+<a href="/Micron/">Micron</a>
+<a href="/Micron/configurator/">Configurator</a>
+<a href="/Micron/mods/">Mods</a>
+<a href="/Micron/manual/">Manual</a>
+<a href="https://discord.gg/VaPfChED23">Discord</a>
+</nav></header>
+<div class="shell">
+<aside>
+<div class="find" role="search"><label for="q">Search the manual</label><input id="q" type="search" autocomplete="off" placeholder="Part, screw or step"></div>
+<button id="menu" aria-expanded="false" aria-controls="toc">Contents</button>
+<nav id="toc" aria-label="Manual contents"><a class="top" href="/Micron/manual/">Micron R1 manual</a>{{TOC}}<a class="pdf" href="{{PDF}}">Download the PDF</a></nav>
+</aside>
+<main id="main" tabindex="-1">
+<div id="found" hidden aria-live="polite"></div>
+<article id="page">
+{{BODY}}
+</article>
+</main>
+</div>
+</body>
+</html>
