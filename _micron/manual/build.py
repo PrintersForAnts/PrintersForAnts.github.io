@@ -42,10 +42,24 @@ def join(parts):
     s = re.sub(r'(https?://[^\s<]+)', r'<a href="\1">\1</a>', s)
     return s
 
+def rows(col):
+    """Puts lines in reading order. A bullet or checkbox stored apart from its text, a little higher or lower, is joined to it."""
+    out, row = [], []
+    for l in sorted(col, key=lambda l: l['y']) + [None]:
+        if row and (l is None or l['y'] - row[0]['y'] > 12):
+            row.sort(key=lambda l: l['x'])
+            if len(row) > 1 and re.fullmatch(rf'[{BULLET}{BOX}]|(\d+|[a-h])\.', row[0]['text']):
+                mark, text = row[0], row[1]
+                space = dict(mark['spans'][-1], text=' ')
+                row[:2] = [dict(text, x=mark['x'], text=mark['text'] + ' ' + text['text'], spans=mark['spans'] + [space] + text['spans'])]
+            out += row; row = []
+        if l: row.append(l)
+    return out
+
 def body(col, key):
     """Turns one column of lines into paragraphs, headings, lists and tables."""
     if not col: return ''
-    col = sorted(col, key=lambda l: (round(l['y'] / 6), l['x']))
+    col = rows(col)
     edge = min(l['x'] for l in col)
     blocks, last = [], None         # block: [kind, [items]]
     i = 0
@@ -272,6 +286,8 @@ def main():
         for k, v in {'TITLE': esc(title), 'DESC': esc(desc), 'URL': url, 'ICON': icon, 'ANT': ant, 'TOC': toc(cur), 'CLS': cls, 'PDF': PDF, 'BODY': content}.items(): s = s.replace('{{' + k + '}}', v)
         d = out / url[len(ROOT):]; d.mkdir(parents=True, exist_ok=True); (d / 'index.html').write_text(s)
 
+    empty = [n for g in pages for n in re.findall(r'id="p(\d+)"(?:(?!</section>).)*?(?:<li></li>|<span></span></label>)', g['html'], re.S)]
+    if empty: print('::warning::Empty list items on page', ', '.join(empty))
     for i, g in enumerate(pages):
         c = g['chapter']; more = ''
         if g.get('main'):
@@ -293,7 +309,7 @@ def main():
     if ver:
         import datetime
         d = datetime.datetime.strptime(ver[1], '%m%d%y'); when = f' This is the {d:%B} {d.day}, {d.year} version.'
-    intro = f'<h1>Micron R1 assembly manual</h1><p class="lead">Written for the LDO Micron+ 180 kit, so other kits may differ in places.{when}</p><p>Page numbers match the <a href="{PDF}">PDF</a>. Ticked checklists are saved in this browser.</p>'
+    intro = f'<h1>Micron R1 assembly manual</h1><p class="lead">Written for the LDO Micron+ 180 kit, so other kits may differ in places.{when}</p><p>Page numbers match the <a href="{PDF}">PDF</a>. Tick off the builder checks as you go. Your progress is saved on this device.</p>'
     write(ROOT, 'Micron R1 assembly manual | Printers for Ants', 'The Micron R1 build manual as a searchable website, from frame to wiring.', None, intro + f'<ol class="all">{rows}</ol>', 'front')
     (out / 'search.json').write_text(json.dumps(index, ensure_ascii=False, separators=(',', ':')))
     for f in ('manual.css', 'manual.js'): shutil.copy(HERE / f, out / f)
