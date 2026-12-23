@@ -258,7 +258,7 @@ def main():
             if pic:
                 alt = 'Diagram' + (' labeled ' + '; '.join(labs) if labs else '')
                 src = f'{ROOT}img/{pic["src"]}'
-                fig = f'<a class="fig" href="{src}"><img src="{src}" width="{pic["w"]}" height="{pic["h"]}" alt="{esc(alt)}" loading="lazy"></a>'
+                fig = f'<a class="fig" href="{src}" style="--w:{pic["w"]};--h:{pic["h"]}"><img src="{src}" width="{pic["w"]}" height="{pic["h"]}" alt="{esc(alt)}" loading="lazy"></a>'
         if s['note']: note = '<div class="note"><b>Note</b>' + body(s['note'], '') + '</div>'
         plain = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', inner + ' ' + note))).strip()
         index.append([g['url'] + f'#p{n}', full or g['title'], g['chapter']['letter'], g['chapter']['name'], plain, ' '.join(labs)])

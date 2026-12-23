@@ -16,6 +16,32 @@
     b.onchange = () => { if (b.checked) ticks[k] = 1; else delete ticks[k]; try { localStorage.setItem(KEY, JSON.stringify(ticks)); } catch {} };
   });
 
+  // Diagrams open over the page. Click to see one full size; Esc, Close, the backdrop or the back button closes it
+  let box = $('#zoom');
+  if (!box) {
+    box = document.createElement('dialog'); box.id = 'zoom'; box.setAttribute('aria-label', 'Diagram');
+    box.innerHTML = '<div><img alt=""></div><button>Close</button>';
+    document.body.append(box);
+    const pic = box.querySelector('img');
+    box.onclick = e => {
+      if (e.target !== pic) return box.close();
+      if (!box.classList.contains('big') && !box.classList.contains('more')) return;
+      const r = pic.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height, pane = pic.parentNode;
+      box.classList.toggle('big');
+      pane.scrollTo(x * pic.width - innerWidth / 2, y * pic.height - innerHeight / 2);
+    };
+    box.onclose = () => { if (history.state?.zoom) history.back(); };
+    addEventListener('popstate', () => { if (box.open) box.close(); });
+  }
+  document.querySelectorAll('.fig').forEach(a => a.onclick = e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;       // still opens in a new tab
+    e.preventDefault();
+    const from = a.querySelector('img'), pic = box.querySelector('img');
+    pic.src = from.currentSrc || from.src; pic.alt = from.alt; pic.width = from.getAttribute('width'); pic.height = from.getAttribute('height');
+    box.className = ''; box.showModal(); history.pushState({zoom: 1}, '');
+    box.classList.toggle('more', pic.getBoundingClientRect().width < pic.getAttribute('width') - 20);
+  });
+
   // Search
   let data, wait;
   const plain = s => s.toLowerCase().replace(/×/g, 'x').replace(/[‘’]/g, "'");

@@ -63,8 +63,18 @@ h1+.step,h2+.step,.tag+.step{border-top:0;padding-top:4px}
 .step.text{grid-template-columns:minmax(0,1fr)}
 .step:target .num{background:var(--green);color:var(--night)}
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(28px,4vw,64px);max-width:1040px}
-.fig{display:block;justify-self:center;cursor:zoom-in}
-.fig img{display:block;max-height:min(76vh,760px);width:auto}
+/* sized before the picture loads, so links to a step land in the right place */
+.fig{display:block;justify-self:center;cursor:zoom-in;width:min(100%,calc(var(--w)*1px),calc(min(76vh,760px)*var(--w)/var(--h)))}
+.fig img{display:block;width:100%;height:auto;aspect-ratio:var(--w)/var(--h)}
+#zoom{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:none}
+#zoom::backdrop{background:#0f181fe0}
+#zoom>div{height:100%;overflow:auto;display:flex;padding:64px 16px 16px;overscroll-behavior:contain}
+#zoom img{margin:auto;display:block;background:#fff;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+#zoom.more img{cursor:zoom-in}
+#zoom.big img{cursor:zoom-out;max-width:none;max-height:none;flex:none}
+#zoom button{position:fixed;top:10px;right:16px;font:600 16px/1 Figtree,sans-serif;height:44px;padding:0 20px;border:2px solid #fff;background:var(--night);color:#fff;cursor:pointer}
+#zoom button:focus-visible{outline-color:var(--green)}
+body:has(#zoom[open]){overflow:hidden}
 .num{display:inline-block;font-size:14px;color:var(--soft);text-decoration:none;padding:2px 6px;margin-left:-6px}
 .num:hover{text-decoration:underline}
 .say ul,.say ol{margin:0 0 1em;padding-left:1.3em;max-width:62ch}
@@ -121,7 +131,7 @@ mark{background:#cdeec2;color:inherit}
 }
 @media(max-width:760px){
  .step,.cols,.all li{grid-template-columns:minmax(0,1fr)}
- .fig img{max-height:none}
+ .fig{width:min(100%,calc(var(--w)*1px))}
  .home{flex-basis:100%}
 }
 @media print{header,aside,.turn{display:none}.shell{display:block}.step{break-inside:avoid}}
