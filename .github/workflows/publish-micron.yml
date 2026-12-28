@@ -1,0 +1,16 @@
+name: Publish Micron pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - '_micron/**'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start the publish workflow in the Micron repo
+        run: gh workflow run configurator-pages.yml --repo PrintersForAnts/Micron --ref main
+        env:
+          GH_TOKEN: ${{ secrets.MICRON_PUBLISH_TOKEN }}
